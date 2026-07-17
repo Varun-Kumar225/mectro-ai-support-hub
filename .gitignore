@@ -1,0 +1,11 @@
+# Local Environment Configurations
+.env
+
+# Python Virtual Environment
+venv/
+__pycache__/
+*.pyc
+
+# IDE Settings
+.vscode/
+.idea/
